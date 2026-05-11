@@ -1,0 +1,22 @@
+h1{
+    color:red;
+    text-align: center;
+}
+
+nav{
+    background-color: black;
+    text-align: center;
+}
+nav a{
+    color:white;
+    margin:5%;
+}
+.container{
+    color:aqua;
+    background-color: lightslategray;
+
+}
+.div1{
+    color:rgb(235, 114, 199);
+    background-color: rgb(72, 148, 214);
+}
