@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Event listener</title>
+    </head>
+    <body>
+        <button id="btn">Click me!</button>
+        <script>
+            let element = document.getElementById("btn");
+            element.addEventListener("click", function(){
+                alert("Clicked button")
+            });
+             element.addEventListener("click", function(){
+                alert("hello")});
+
+                 element.addEventListener("mouseover", function(){
+                element.style.backgroundColor='pink'});
+
+                element.addEventListener("mouseleave", function(){
+                element.style.backgroundColor='grey'});
+                element.addEventListener("mouseup", function(){
+                element.style.backgroundColor='blue'});
+
+
+        </script>
+    </body>
+</html>

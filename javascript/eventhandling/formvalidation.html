@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Form</title>
+        <style>
+            .box{
+                background-color: rgb(202, 202, 199);
+                display: flex;
+                flex-direction: column;
+                width: 300px;
+                margin: auto;
+                gap: 10px;
+                
+                border-radius: 10px;
+                box-shadow: 0 0 10px grey;
+                padding: 20px;
+            }
+            body{
+                background-color: rgb(210, 191, 236);
+                }
+                h1{
+                    text-align: center;
+                }
+                button{
+                    background-color: rgb(71, 73, 73);
+                }
+                button:hover{
+                    background-color: palevioletred;
+                }
+        </style>
+    </head>
+    <body>
+        <h1>Registration form</h1>
+        <form class="box" onsubmit="return validate()">
+            <label>Name</label>
+            <input type="text" id="name">
+            <label>Email</label>
+            <input type="email" id="email">
+            <label>password</label>
+            <input type="password" id="pass">
+            <button>Submit</button>
+
+        </form>
+        <script> 
+            function validate(){
+                let name= document.getElementById("name").value;
+                let email = document.getElementById("email").value;
+                let password = document.getElementById("pass").value;
+                let pattern = /^(?=.*[A-Z])(?=.*[a-z])(?=.*[@!#$%&?])(?=.*\d).{8,}$/
+
+                if(name==""||email==""||password==""){
+                    alert("All Fields Required!");
+                    return false;
+                }
+                if(!pattern.test(password)){
+                    alert("Password must contain atleast 1 capital,1digit,1spacial character and minimum 8 digit");
+                    return false;
+                }
+                alert("Form submitted successfully");
+                return true;
+
+
+            }        
+            </script>
+    </body>
+</html>

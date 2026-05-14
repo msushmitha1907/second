@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <button id="btn">Click Me</button>
+        <script>
+            
+            let element=document.getElementById("btn");
+            element.onclick= function(){ 
+                alert("button clicked") ;        
+                }
+                element.onmouseover=function(){
+                    element.style.color="Green";
+                    element.style.backgroundColor="Yellow";
+
+                }
+                    element.onmouseleave=function(){
+                        element.style.backgroundColor="Orange";
+                    }
+
+            
+        </script>
+    </body>
+</html>
